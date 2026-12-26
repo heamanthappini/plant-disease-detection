@@ -44,6 +44,25 @@ FloraGuard AI is an end-to-end, scientifically reproducible agricultural AI plat
 
 ---
 
+## 🎥 Live Interface Demo Video (`1080p • 30 FPS • 84s`)
+
+Recorded directly from the running React + FastAPI + MobileNetV2 application using real untouched PlantVillage test images (zero mocked predictions or fabricated metrics):
+
+[![Watch FloraGuard AI Live Demo](docs/demo_preview.jpg)](https://github.com/heamanthappini/plant-disease-detection/blob/main/FloraGuard_AI_Demo.mp4)
+
+**[▶ Watch Video on GitHub](https://github.com/heamanthappini/plant-disease-detection/blob/main/FloraGuard_AI_Demo.mp4)** · **[⬇ Download `FloraGuard_AI_Demo.mp4` (6.2 MB)](https://github.com/heamanthappini/plant-disease-detection/raw/main/FloraGuard_AI_Demo.mp4)**
+
+| Section | What It Shows |
+| :--- | :--- |
+| **01 • Landing Showcase** | Hero field backdrop, project overview, 14 crops, 38 classes, multilingual EN/TE/HI toggle |
+| **02 • Plant Health Dashboard** | Real database-backed KPIs, `Model Ready (KERAS)` badge, health trends & recent scans |
+| **03 • Disease Scanner** | Uploading a real untouched `Strawberry___Leaf_scorch` test leaf, Grad-CAM & 5-view TTA |
+| **04 • Calibrated Diagnosis & Grad-CAM** | `99.4%` temp-scaled confidence (`T=0.592`, raw `85.7%`), Top-3 bars, `out_relu` heatmap & disease profile |
+| **05 • Encyclopedia & History** | Searchable 38-class catalog (`early blight` profile modal) + persisted history with CSV/PDF export |
+| **06 • Analytics & Federated Lab** | **97.99%** test acc, **0.00413** ECE, PlantDoc adaptation table (`22.5% → 43.6%`), 4-client FedAvg topology & convergence |
+
+---
+
 ## 2. Project Structure
 
 ```text
