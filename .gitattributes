@@ -1,0 +1,5 @@
+models/floraguard_mobilenetv2.keras filter=lfs diff=lfs merge=lfs -text
+models/floraguard_mobilenetv2.tflite filter=lfs diff=lfs merge=lfs -text
+models/floraguard_mobilenetv2_fp16.tflite filter=lfs diff=lfs merge=lfs -text
+models/floraguard_mobilenetv2_federated.keras filter=lfs diff=lfs merge=lfs -text
+models/floraguard_mobilenetv2_field_adapted.keras filter=lfs diff=lfs merge=lfs -text

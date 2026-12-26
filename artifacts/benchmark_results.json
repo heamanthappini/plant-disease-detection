@@ -1,0 +1,30 @@
+{
+  "image_size": 224,
+  "runs_per_runtime": 25,
+  "benchmarks": [
+    {
+      "runtime": "keras",
+      "path": "models\\floraguard_mobilenetv2.keras",
+      "size_mb": 10.47,
+      "mean_ms": 1879.04,
+      "p95_ms": 2029.21,
+      "runs": 25
+    },
+    {
+      "runtime": "tflite",
+      "path": "models\\floraguard_mobilenetv2.tflite",
+      "size_mb": 9.78,
+      "mean_ms": 8.57,
+      "p95_ms": 9.42,
+      "runs": 25
+    },
+    {
+      "runtime": "tflite",
+      "path": "models\\floraguard_mobilenetv2_fp16.tflite",
+      "size_mb": 4.97,
+      "mean_ms": 7.71,
+      "p95_ms": 8.77,
+      "runs": 25
+    }
+  ]
+}

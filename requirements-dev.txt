@@ -1,0 +1,10 @@
+# Optional development, testing, linting, and ONNX conversion dependencies
+pytest>=8.3.0
+pytest-asyncio>=0.25.0
+ruff>=0.9.0
+# Optional: ONNX model conversion (install separately if desired to isolate pins)
+# tf2onnx>=1.18.0
+# Optional: PostgreSQL production driver
+# psycopg2-binary>=2.9.10
+# Optional: Kaggle CLI for Kaggle dataset downloads
+# kaggle>=1.7.0

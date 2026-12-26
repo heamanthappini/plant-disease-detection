@@ -1,0 +1,226 @@
+{
+  "model_path": "models\\floraguard_mobilenetv2.keras",
+  "model_size_mb": 10.47,
+  "num_classes": 38,
+  "image_size": 224,
+  "test_samples": 8137,
+  "accuracy": 0.97985,
+  "macro_precision": 0.97309,
+  "macro_recall": 0.97544,
+  "macro_f1": 0.97403,
+  "weighted_f1": 0.97973,
+  "top3_accuracy": 0.99668,
+  "roc_auc_ovr_macro": 0.99968,
+  "calibration": {
+    "temperature": 0.59203,
+    "ece": 0.00413,
+    "ece_uncalibrated": 0.07502,
+    "brier_score": 0.03293,
+    "reliability_bins": [
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.267,
+        "count": 2,
+        "avg_confidence": 0.209,
+        "avg_accuracy": 0.0
+      },
+      {
+        "bin_low": 0.267,
+        "bin_high": 0.333,
+        "count": 3,
+        "avg_confidence": 0.3073,
+        "avg_accuracy": 0.3333
+      },
+      {
+        "bin_low": 0.333,
+        "bin_high": 0.4,
+        "count": 14,
+        "avg_confidence": 0.3695,
+        "avg_accuracy": 0.7143
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.467,
+        "count": 24,
+        "avg_confidence": 0.4278,
+        "avg_accuracy": 0.5417
+      },
+      {
+        "bin_low": 0.467,
+        "bin_high": 0.533,
+        "count": 40,
+        "avg_confidence": 0.5094,
+        "avg_accuracy": 0.6
+      },
+      {
+        "bin_low": 0.533,
+        "bin_high": 0.6,
+        "count": 43,
+        "avg_confidence": 0.5676,
+        "avg_accuracy": 0.6977
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.667,
+        "count": 54,
+        "avg_confidence": 0.6367,
+        "avg_accuracy": 0.6481
+      },
+      {
+        "bin_low": 0.667,
+        "bin_high": 0.733,
+        "count": 54,
+        "avg_confidence": 0.6978,
+        "avg_accuracy": 0.6481
+      },
+      {
+        "bin_low": 0.733,
+        "bin_high": 0.8,
+        "count": 88,
+        "avg_confidence": 0.7709,
+        "avg_accuracy": 0.8295
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 0.867,
+        "count": 118,
+        "avg_confidence": 0.8377,
+        "avg_accuracy": 0.839
+      },
+      {
+        "bin_low": 0.867,
+        "bin_high": 0.933,
+        "count": 193,
+        "avg_confidence": 0.9059,
+        "avg_accuracy": 0.9378
+      },
+      {
+        "bin_low": 0.933,
+        "bin_high": 1.0,
+        "count": 7504,
+        "avg_confidence": 0.9959,
+        "avg_accuracy": 0.9957
+      }
+    ],
+    "confidence_tiers_test": [
+      {
+        "tier_key": "very_high",
+        "tier_label": "Very high confidence",
+        "range_label": "95\u2013100%",
+        "count": 7400,
+        "coverage_pct": 90.94,
+        "empirical_accuracy": 0.99649
+      },
+      {
+        "tier_key": "high",
+        "tier_label": "High confidence",
+        "range_label": "85\u201395%",
+        "count": 343,
+        "coverage_pct": 4.22,
+        "empirical_accuracy": 0.93294
+      },
+      {
+        "tier_key": "moderate",
+        "tier_label": "Moderate confidence",
+        "range_label": "70\u201385%",
+        "count": 185,
+        "coverage_pct": 2.27,
+        "empirical_accuracy": 0.79459
+      },
+      {
+        "tier_key": "low",
+        "tier_label": "Low confidence",
+        "range_label": "50\u201370%",
+        "count": 154,
+        "coverage_pct": 1.89,
+        "empirical_accuracy": 0.64286
+      },
+      {
+        "tier_key": "unreliable",
+        "tier_label": "Unable to identify reliably",
+        "range_label": "0\u201350%",
+        "count": 55,
+        "coverage_pct": 0.68,
+        "empirical_accuracy": 0.6
+      }
+    ]
+  },
+  "batch_inference_seconds": 67.969,
+  "avg_image_latency_ms_batched": 8.35,
+  "single_image_latency_ms": 1993.26,
+  "external_field_validation": {
+    "dataset": "PlantDoc (Mapped Compatible Classes \u2014 Untouched Test Split)",
+    "sample_count": 236,
+    "accuracy": 0.22458,
+    "macro_precision": 0.25584,
+    "macro_recall": 0.17041,
+    "macro_f1": 0.16788,
+    "weighted_f1": 0.21992,
+    "top3_accuracy": 0.36441,
+    "nll": 4.69722,
+    "ece": 0.39682,
+    "brier": 1.09651
+  },
+  "is_smoke_test": false,
+  "evaluated_at": "2026-12-26T05:40:44.617142+00:00",
+  "targets_met": {
+    "accuracy_gt_95": true,
+    "macro_precision_gt_95": true,
+    "macro_recall_gt_95": true,
+    "macro_f1_gt_95": true
+  },
+  "confusion_matrix_top_pairs": [
+    {
+      "true_label": "Corn_(maize)___Northern_Leaf_Blight",
+      "predicted_label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "count": 11
+    },
+    {
+      "true_label": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "predicted_label": "Tomato___Target_Spot",
+      "count": 11
+    },
+    {
+      "true_label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "predicted_label": "Corn_(maize)___Northern_Leaf_Blight",
+      "count": 10
+    },
+    {
+      "true_label": "Tomato___Target_Spot",
+      "predicted_label": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "count": 7
+    },
+    {
+      "true_label": "Tomato___Early_blight",
+      "predicted_label": "Tomato___Bacterial_spot",
+      "count": 6
+    },
+    {
+      "true_label": "Tomato___Early_blight",
+      "predicted_label": "Tomato___Late_blight",
+      "count": 5
+    },
+    {
+      "true_label": "Tomato___Early_blight",
+      "predicted_label": "Tomato___Septoria_leaf_spot",
+      "count": 5
+    },
+    {
+      "true_label": "Tomato___Early_blight",
+      "predicted_label": "Tomato___Target_Spot",
+      "count": 5
+    },
+    {
+      "true_label": "Tomato___Target_Spot",
+      "predicted_label": "Tomato___Septoria_leaf_spot",
+      "count": 5
+    },
+    {
+      "true_label": "Tomato___healthy",
+      "predicted_label": "Tomato___Target_Spot",
+      "count": 5
+    }
+  ],
+  "model_name": "v1_baseline_mobilenetv2",
+  "val_accuracy_sel": 0.97498
+}

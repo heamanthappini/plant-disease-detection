@@ -1,0 +1,175 @@
+{
+  "model_path": "models\\floraguard_mobilenetv2_federated.keras",
+  "model_size_mb": 10.62,
+  "num_classes": 38,
+  "image_size": 224,
+  "test_samples": 8137,
+  "accuracy": 0.97247,
+  "macro_precision": 0.96515,
+  "macro_recall": 0.96828,
+  "macro_f1": 0.96659,
+  "weighted_f1": 0.97243,
+  "top3_accuracy": 0.9968,
+  "roc_auc_ovr_macro": 0.99947,
+  "calibration": {
+    "ece": 0.0203,
+    "brier_score": 0.04372,
+    "reliability_bins": [
+      {
+        "bin_low": 0.133,
+        "bin_high": 0.2,
+        "count": 3,
+        "avg_confidence": 0.1756,
+        "avg_accuracy": 0.3333
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.267,
+        "count": 7,
+        "avg_confidence": 0.2528,
+        "avg_accuracy": 0.4286
+      },
+      {
+        "bin_low": 0.267,
+        "bin_high": 0.333,
+        "count": 19,
+        "avg_confidence": 0.3082,
+        "avg_accuracy": 0.3158
+      },
+      {
+        "bin_low": 0.333,
+        "bin_high": 0.4,
+        "count": 29,
+        "avg_confidence": 0.3667,
+        "avg_accuracy": 0.5862
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.467,
+        "count": 52,
+        "avg_confidence": 0.4365,
+        "avg_accuracy": 0.5962
+      },
+      {
+        "bin_low": 0.467,
+        "bin_high": 0.533,
+        "count": 95,
+        "avg_confidence": 0.5026,
+        "avg_accuracy": 0.5789
+      },
+      {
+        "bin_low": 0.533,
+        "bin_high": 0.6,
+        "count": 72,
+        "avg_confidence": 0.5693,
+        "avg_accuracy": 0.6944
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.667,
+        "count": 83,
+        "avg_confidence": 0.6355,
+        "avg_accuracy": 0.759
+      },
+      {
+        "bin_low": 0.667,
+        "bin_high": 0.733,
+        "count": 89,
+        "avg_confidence": 0.7034,
+        "avg_accuracy": 0.809
+      },
+      {
+        "bin_low": 0.733,
+        "bin_high": 0.8,
+        "count": 135,
+        "avg_confidence": 0.7681,
+        "avg_accuracy": 0.8593
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 0.867,
+        "count": 205,
+        "avg_confidence": 0.8384,
+        "avg_accuracy": 0.9317
+      },
+      {
+        "bin_low": 0.867,
+        "bin_high": 0.933,
+        "count": 431,
+        "avg_confidence": 0.9048,
+        "avg_accuracy": 0.9536
+      },
+      {
+        "bin_low": 0.933,
+        "bin_high": 1.0,
+        "count": 6917,
+        "avg_confidence": 0.9884,
+        "avg_accuracy": 0.9971
+      }
+    ]
+  },
+  "batch_inference_seconds": 72.616,
+  "avg_image_latency_ms_batched": 8.92,
+  "single_image_latency_ms": 2273.45,
+  "external_field_validation": null,
+  "is_smoke_test": false,
+  "evaluated_at": "2026-12-26T05:48:35.222857+00:00",
+  "targets_met": {
+    "accuracy_gt_95": true,
+    "macro_precision_gt_95": true,
+    "macro_recall_gt_95": true,
+    "macro_f1_gt_95": true
+  },
+  "confusion_matrix_top_pairs": [
+    {
+      "true_label": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "predicted_label": "Tomato___Target_Spot",
+      "count": 12
+    },
+    {
+      "true_label": "Tomato___Target_Spot",
+      "predicted_label": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "count": 10
+    },
+    {
+      "true_label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "predicted_label": "Corn_(maize)___Northern_Leaf_Blight",
+      "count": 8
+    },
+    {
+      "true_label": "Corn_(maize)___Northern_Leaf_Blight",
+      "predicted_label": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "count": 8
+    },
+    {
+      "true_label": "Tomato___Late_blight",
+      "predicted_label": "Tomato___Early_blight",
+      "count": 7
+    },
+    {
+      "true_label": "Tomato___Target_Spot",
+      "predicted_label": "Tomato___Early_blight",
+      "count": 6
+    },
+    {
+      "true_label": "Tomato___Bacterial_spot",
+      "predicted_label": "Tomato___Septoria_leaf_spot",
+      "count": 5
+    },
+    {
+      "true_label": "Tomato___Early_blight",
+      "predicted_label": "Tomato___Septoria_leaf_spot",
+      "count": 5
+    },
+    {
+      "true_label": "Tomato___Early_blight",
+      "predicted_label": "Tomato___Target_Spot",
+      "count": 5
+    },
+    {
+      "true_label": "Tomato___Late_blight",
+      "predicted_label": "Potato___Late_blight",
+      "count": 5
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "keras": {
+    "path": "models\\floraguard_mobilenetv2.keras",
+    "size_mb": 10.47
+  },
+  "tflite_fp32": {
+    "path": "models\\floraguard_mobilenetv2.tflite",
+    "size_mb": 9.78,
+    "parity": {
+      "max_abs_prob_diff": 2e-06,
+      "top1_agreement": 1.0
+    }
+  },
+  "tflite_fp16": {
+    "path": "models\\floraguard_mobilenetv2_fp16.tflite",
+    "size_mb": 4.97,
+    "parity": {
+      "max_abs_prob_diff": 0.00955,
+      "top1_agreement": 1.0
+    }
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "model_name": "v1_baseline_mobilenetv2",
+  "temperature": 0.59203,
+  "calibration_set_size": 4076,
+  "selection_set_size": 4077,
+  "cal_nll_before": 0.1517,
+  "cal_nll_after": 0.0871,
+  "cal_ece_before": 0.06938,
+  "cal_ece_after": 0.00661,
+  "test_ece_before": 0.07502,
+  "test_ece_after": 0.00413,
+  "test_brier_before": 0.04723,
+  "test_brier_after": 0.03293,
+  "bins_before": [
+    {
+      "bin_low": 0.067,
+      "bin_high": 0.133,
+      "count": 2,
+      "avg_confidence": 0.1226,
+      "avg_accuracy": 0.0
+    },
+    {
+      "bin_low": 0.133,
+      "bin_high": 0.2,
+      "count": 10,
+      "avg_confidence": 0.187,
+      "avg_accuracy": 0.6
+    },
+    {
+      "bin_low": 0.2,
+      "bin_high": 0.267,
+      "count": 28,
+      "avg_confidence": 0.2398,
+      "avg_accuracy": 0.6429
+    },
+    {
+      "bin_low": 0.267,
+      "bin_high": 0.333,
+      "count": 45,
+      "avg_confidence": 0.3071,
+      "avg_accuracy": 0.6222
+    },
+    {
+      "bin_low": 0.333,
+      "bin_high": 0.4,
+      "count": 54,
+      "avg_confidence": 0.3705,
+      "avg_accuracy": 0.7778
+    },
+    {
+      "bin_low": 0.4,
+      "bin_high": 0.467,
+      "count": 86,
+      "avg_confidence": 0.4322,
+      "avg_accuracy": 0.686
+    },
+    {
+      "bin_low": 0.467,
+      "bin_high": 0.533,
+      "count": 112,
+      "avg_confidence": 0.4999,
+      "avg_accuracy": 0.7589
+    },
+    {
+      "bin_low": 0.533,
+      "bin_high": 0.6,
+      "count": 119,
+      "avg_confidence": 0.5684,
+      "avg_accuracy": 0.8739
+    },
+    {
+      "bin_low": 0.6,
+      "bin_high": 0.667,
+      "count": 180,
+      "avg_confidence": 0.632,
+      "avg_accuracy": 0.9333
+    },
+    {
+      "bin_low": 0.667,
+      "bin_high": 0.733,
+      "count": 187,
+      "avg_confidence": 0.7026,
+      "avg_accuracy": 0.9465
+    },
+    {
+      "bin_low": 0.733,
+      "bin_high": 0.8,
+      "count": 281,
+      "avg_confidence": 0.7658,
+      "avg_accuracy": 0.9644
+    },
+    {
+      "bin_low": 0.8,
+      "bin_high": 0.867,
+      "count": 478,
+      "avg_confidence": 0.8365,
+      "avg_accuracy": 0.9874
+    },
+    {
+      "bin_low": 0.867,
+      "bin_high": 0.933,
+      "count": 1191,
+      "avg_confidence": 0.9058,
+      "avg_accuracy": 0.9941
+    },
+    {
+      "bin_low": 0.933,
+      "bin_high": 1.0,
+      "count": 5364,
+      "avg_confidence": 0.9733,
+      "avg_accuracy": 0.9991
+    }
+  ],
+  "bins_after": [
+    {
+      "bin_low": 0.2,
+      "bin_high": 0.267,
+      "count": 2,
+      "avg_confidence": 0.209,
+      "avg_accuracy": 0.0
+    },
+    {
+      "bin_low": 0.267,
+      "bin_high": 0.333,
+      "count": 3,
+      "avg_confidence": 0.3073,
+      "avg_accuracy": 0.3333
+    },
+    {
+      "bin_low": 0.333,
+      "bin_high": 0.4,
+      "count": 14,
+      "avg_confidence": 0.3695,
+      "avg_accuracy": 0.7143
+    },
+    {
+      "bin_low": 0.4,
+      "bin_high": 0.467,
+      "count": 24,
+      "avg_confidence": 0.4278,
+      "avg_accuracy": 0.5417
+    },
+    {
+      "bin_low": 0.467,
+      "bin_high": 0.533,
+      "count": 40,
+      "avg_confidence": 0.5094,
+      "avg_accuracy": 0.6
+    },
+    {
+      "bin_low": 0.533,
+      "bin_high": 0.6,
+      "count": 43,
+      "avg_confidence": 0.5676,
+      "avg_accuracy": 0.6977
+    },
+    {
+      "bin_low": 0.6,
+      "bin_high": 0.667,
+      "count": 54,
+      "avg_confidence": 0.6367,
+      "avg_accuracy": 0.6481
+    },
+    {
+      "bin_low": 0.667,
+      "bin_high": 0.733,
+      "count": 54,
+      "avg_confidence": 0.6978,
+      "avg_accuracy": 0.6481
+    },
+    {
+      "bin_low": 0.733,
+      "bin_high": 0.8,
+      "count": 88,
+      "avg_confidence": 0.7709,
+      "avg_accuracy": 0.8295
+    },
+    {
+      "bin_low": 0.8,
+      "bin_high": 0.867,
+      "count": 118,
+      "avg_confidence": 0.8377,
+      "avg_accuracy": 0.839
+    },
+    {
+      "bin_low": 0.867,
+      "bin_high": 0.933,
+      "count": 193,
+      "avg_confidence": 0.9059,
+      "avg_accuracy": 0.9378
+    },
+    {
+      "bin_low": 0.933,
+      "bin_high": 1.0,
+      "count": 7504,
+      "avg_confidence": 0.9959,
+      "avg_accuracy": 0.9957
+    }
+  ],
+  "confidence_tiers_val": [
+    {
+      "tier_key": "very_high",
+      "tier_label": "Very high confidence",
+      "range_label": "95\u2013100%",
+      "count": 3702,
+      "coverage_pct": 90.8,
+      "empirical_accuracy": 0.99298
+    },
+    {
+      "tier_key": "high",
+      "tier_label": "High confidence",
+      "range_label": "85\u201395%",
+      "count": 176,
+      "coverage_pct": 4.32,
+      "empirical_accuracy": 0.89773
+    },
+    {
+      "tier_key": "moderate",
+      "tier_label": "Moderate confidence",
+      "range_label": "70\u201385%",
+      "count": 87,
+      "coverage_pct": 2.13,
+      "empirical_accuracy": 0.81609
+    },
+    {
+      "tier_key": "low",
+      "tier_label": "Low confidence",
+      "range_label": "50\u201370%",
+      "count": 84,
+      "coverage_pct": 2.06,
+      "empirical_accuracy": 0.65476
+    },
+    {
+      "tier_key": "unreliable",
+      "tier_label": "Unable to identify reliably",
+      "range_label": "0\u201350%",
+      "count": 28,
+      "coverage_pct": 0.69,
+      "empirical_accuracy": 0.53571
+    }
+  ],
+  "confidence_tiers_test": [
+    {
+      "tier_key": "very_high",
+      "tier_label": "Very high confidence",
+      "range_label": "95\u2013100%",
+      "count": 7400,
+      "coverage_pct": 90.94,
+      "empirical_accuracy": 0.99649
+    },
+    {
+      "tier_key": "high",
+      "tier_label": "High confidence",
+      "range_label": "85\u201395%",
+      "count": 343,
+      "coverage_pct": 4.22,
+      "empirical_accuracy": 0.93294
+    },
+    {
+      "tier_key": "moderate",
+      "tier_label": "Moderate confidence",
+      "range_label": "70\u201385%",
+      "count": 185,
+      "coverage_pct": 2.27,
+      "empirical_accuracy": 0.79459
+    },
+    {
+      "tier_key": "low",
+      "tier_label": "Low confidence",
+      "range_label": "50\u201370%",
+      "count": 154,
+      "coverage_pct": 1.89,
+      "empirical_accuracy": 0.64286
+    },
+    {
+      "tier_key": "unreliable",
+      "tier_label": "Unable to identify reliably",
+      "range_label": "0\u201350%",
+      "count": 55,
+      "coverage_pct": 0.68,
+      "empirical_accuracy": 0.6
+    }
+  ],
+  "fitted_at": "2026-12-26T05:40:43.206667+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "image_size": 224,
+  "channels": 3,
+  "color_mode": "RGB",
+  "exif_transpose": true,
+  "preprocessing_mode": "mobilenet_v2_minus1_to_1",
+  "normalization_formula": "(pixel / 127.5) - 1.0",
+  "augmentation_train_only": true,
+  "num_classes": 38,
+  "seed": 42,
+  "dataset_source": "datasets\\raw\\plantvillage"
+}

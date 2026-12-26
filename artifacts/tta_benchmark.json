@@ -1,0 +1,19 @@
+{
+  "sample_count": 190,
+  "standard": {
+    "accuracy": 0.96316,
+    "macro_f1": 0.96285,
+    "avg_ms_per_image": 9436.28
+  },
+  "tta_5_views": {
+    "accuracy": 0.96842,
+    "macro_f1": 0.9685,
+    "avg_ms_per_image": 332.99
+  },
+  "tta_7_views": {
+    "accuracy": 0.96842,
+    "macro_f1": 0.9685,
+    "avg_ms_per_image": 415.59
+  },
+  "recommended_default": true
+}

@@ -1,0 +1,372 @@
+{
+  "promoted_champion": "v1_baseline_mobilenetv2",
+  "promoted_over_v1": false,
+  "ensemble_fit_stats": {
+    "nll": 0.09599,
+    "accuracy": 0.97228,
+    "init_equal_nll": 0.09822
+  },
+  "tta_benchmark": {
+    "sample_count": 190,
+    "standard": {
+      "accuracy": 0.96316,
+      "macro_f1": 0.96285,
+      "avg_ms_per_image": 9436.28
+    },
+    "tta_5_views": {
+      "accuracy": 0.96842,
+      "macro_f1": 0.9685,
+      "avg_ms_per_image": 332.99
+    },
+    "tta_7_views": {
+      "accuracy": 0.96842,
+      "macro_f1": 0.9685,
+      "avg_ms_per_image": 415.59
+    },
+    "recommended_default": true
+  },
+  "models": [
+    {
+      "name": "v1_baseline_mobilenetv2",
+      "description": "Single Dense(256), ReLU, ls=0.05, AdamW step-plateau",
+      "sel_val": {
+        "accuracy": 0.97498,
+        "macro_precision": 0.96849,
+        "macro_recall": 0.96462,
+        "macro_f1": 0.96611,
+        "weighted_f1": 0.97482,
+        "top3_accuracy": 0.99657,
+        "nll": 0.16014,
+        "ece": 0.07059,
+        "brier": 0.05423
+      },
+      "sel_val_cal_ece": 0.00837,
+      "test": {
+        "accuracy": 0.97985,
+        "macro_precision": 0.97309,
+        "macro_recall": 0.97544,
+        "macro_f1": 0.97403,
+        "weighted_f1": 0.97973,
+        "top3_accuracy": 0.99668,
+        "nll": 0.14557,
+        "ece": 0.07502,
+        "brier": 0.04723
+      },
+      "plantdoc_test": {
+        "accuracy": 0.22458,
+        "macro_precision": 0.25584,
+        "macro_recall": 0.17041,
+        "macro_f1": 0.16788,
+        "weighted_f1": 0.21992,
+        "top3_accuracy": 0.36441,
+        "nll": 3.54838,
+        "ece": 0.15962,
+        "brier": 0.94914
+      },
+      "temperature": 0.59203,
+      "train_seconds": null
+    },
+    {
+      "name": "v2_dual_swish_ls0",
+      "description": "Dual Dense(256\u2192128), Swish, pool BN, Cosine LR, ls=0.0",
+      "sel_val": {
+        "accuracy": 0.96443,
+        "macro_precision": 0.95532,
+        "macro_recall": 0.9547,
+        "macro_f1": 0.95473,
+        "weighted_f1": 0.96452,
+        "top3_accuracy": 0.9973,
+        "nll": 0.11984,
+        "ece": 0.00759,
+        "brier": 0.05529
+      },
+      "sel_val_cal_ece": 0.00801,
+      "test": {
+        "accuracy": 0.96915,
+        "macro_precision": 0.95938,
+        "macro_recall": 0.96538,
+        "macro_f1": 0.96215,
+        "weighted_f1": 0.96914,
+        "top3_accuracy": 0.99594,
+        "nll": 0.10074,
+        "ece": 0.00367,
+        "brier": 0.04828
+      },
+      "plantdoc_test": {
+        "accuracy": 0.24153,
+        "macro_precision": 0.28684,
+        "macro_recall": 0.17737,
+        "macro_f1": 0.19099,
+        "weighted_f1": 0.25189,
+        "top3_accuracy": 0.42373,
+        "nll": 5.44567,
+        "ece": 0.47323,
+        "brier": 1.19363
+      },
+      "temperature": 1.05095,
+      "train_seconds": 128.52
+    },
+    {
+      "name": "v2_dual_swish_ls02",
+      "description": "Dual Dense(256\u2192128), Swish, pool BN, Cosine LR, ls=0.02",
+      "sel_val": {
+        "accuracy": 0.97155,
+        "macro_precision": 0.96518,
+        "macro_recall": 0.9602,
+        "macro_f1": 0.96215,
+        "weighted_f1": 0.97137,
+        "top3_accuracy": 0.99583,
+        "nll": 0.11913,
+        "ece": 0.01919,
+        "brier": 0.04602
+      },
+      "sel_val_cal_ece": 0.01047,
+      "test": {
+        "accuracy": 0.97616,
+        "macro_precision": 0.96983,
+        "macro_recall": 0.9718,
+        "macro_f1": 0.97068,
+        "weighted_f1": 0.97607,
+        "top3_accuracy": 0.9973,
+        "nll": 0.09881,
+        "ece": 0.023,
+        "brier": 0.03913
+      },
+      "plantdoc_test": {
+        "accuracy": 0.19068,
+        "macro_precision": 0.16583,
+        "macro_recall": 0.14382,
+        "macro_f1": 0.13805,
+        "weighted_f1": 0.1807,
+        "top3_accuracy": 0.34322,
+        "nll": 3.55484,
+        "ece": 0.19823,
+        "brier": 0.98822
+      },
+      "temperature": 0.7863,
+      "train_seconds": 248.92
+    },
+    {
+      "name": "v2_dual_relu_mixup",
+      "description": "Dual Dense(256\u2192128), ReLU, Feature MixUp(\u03b1=0.2), Cosine LR",
+      "sel_val": {
+        "accuracy": 0.97008,
+        "macro_precision": 0.96266,
+        "macro_recall": 0.95555,
+        "macro_f1": 0.95861,
+        "weighted_f1": 0.96977,
+        "top3_accuracy": 0.99534,
+        "nll": 0.13211,
+        "ece": 0.02682,
+        "brier": 0.04742
+      },
+      "sel_val_cal_ece": 0.00726,
+      "test": {
+        "accuracy": 0.9737,
+        "macro_precision": 0.9699,
+        "macro_recall": 0.96687,
+        "macro_f1": 0.96814,
+        "weighted_f1": 0.97342,
+        "top3_accuracy": 0.99619,
+        "nll": 0.11308,
+        "ece": 0.03091,
+        "brier": 0.04144
+      },
+      "plantdoc_test": {
+        "accuracy": 0.1822,
+        "macro_precision": 0.19841,
+        "macro_recall": 0.13147,
+        "macro_f1": 0.12756,
+        "weighted_f1": 0.17832,
+        "top3_accuracy": 0.38983,
+        "nll": 3.70039,
+        "ece": 0.27511,
+        "brier": 1.01027
+      },
+      "temperature": 0.76474,
+      "train_seconds": 333.03
+    },
+    {
+      "name": "v2_dual_swish_hardmine",
+      "description": "Dual Dense(256\u2192128), Swish, Hard-Example Mining weights",
+      "sel_val": {
+        "accuracy": 0.97057,
+        "macro_precision": 0.95968,
+        "macro_recall": 0.96079,
+        "macro_f1": 0.95992,
+        "weighted_f1": 0.97033,
+        "top3_accuracy": 0.99583,
+        "nll": 0.12481,
+        "ece": 0.01813,
+        "brier": 0.04857
+      },
+      "sel_val_cal_ece": 0.0096,
+      "test": {
+        "accuracy": 0.97419,
+        "macro_precision": 0.96728,
+        "macro_recall": 0.96889,
+        "macro_f1": 0.96795,
+        "weighted_f1": 0.97408,
+        "top3_accuracy": 0.9968,
+        "nll": 0.10065,
+        "ece": 0.0201,
+        "brier": 0.04043
+      },
+      "plantdoc_test": {
+        "accuracy": 0.23305,
+        "macro_precision": 0.23204,
+        "macro_recall": 0.16044,
+        "macro_f1": 0.16158,
+        "weighted_f1": 0.23052,
+        "top3_accuracy": 0.41525,
+        "nll": 3.45825,
+        "ece": 0.15702,
+        "brier": 0.94298
+      },
+      "temperature": 0.80594,
+      "train_seconds": 236.58
+    },
+    {
+      "name": "v2_single_swish_ls0",
+      "description": "Single Dense(256), Swish, pool BN, Cosine LR, ls=0.0",
+      "sel_val": {
+        "accuracy": 0.96296,
+        "macro_precision": 0.95256,
+        "macro_recall": 0.95081,
+        "macro_f1": 0.95136,
+        "weighted_f1": 0.96299,
+        "top3_accuracy": 0.99755,
+        "nll": 0.11874,
+        "ece": 0.00626,
+        "brier": 0.05489
+      },
+      "sel_val_cal_ece": 0.00668,
+      "test": {
+        "accuracy": 0.96768,
+        "macro_precision": 0.95953,
+        "macro_recall": 0.96187,
+        "macro_f1": 0.9603,
+        "weighted_f1": 0.96776,
+        "top3_accuracy": 0.99668,
+        "nll": 0.10549,
+        "ece": 0.00567,
+        "brier": 0.05038
+      },
+      "plantdoc_test": {
+        "accuracy": 0.24576,
+        "macro_precision": 0.28347,
+        "macro_recall": 0.2075,
+        "macro_f1": 0.20257,
+        "weighted_f1": 0.23657,
+        "top3_accuracy": 0.42797,
+        "nll": 5.75696,
+        "ece": 0.49529,
+        "brier": 1.2031
+      },
+      "temperature": 1.00361,
+      "train_seconds": 116.71
+    },
+    {
+      "name": "v2_weighted_ensemble",
+      "description": "Calibrated weighted ensemble of 4 MobileNetV2 models",
+      "members": {
+        "v2_dual_swish_ls02": 0.4183,
+        "v2_dual_swish_hardmine": 0.0457,
+        "v2_dual_relu_mixup": 0.0578,
+        "v2_dual_swish_ls0": 0.4782
+      },
+      "sel_val": {
+        "accuracy": 0.97228,
+        "macro_precision": 0.96423,
+        "macro_recall": 0.96248,
+        "macro_f1": 0.9629,
+        "weighted_f1": 0.97222,
+        "top3_accuracy": 0.99755,
+        "nll": 0.10842,
+        "ece": 0.0168,
+        "brier": 0.04563
+      },
+      "sel_val_cal_ece": 0.00813,
+      "test": {
+        "accuracy": 0.97554,
+        "macro_precision": 0.9682,
+        "macro_recall": 0.9706,
+        "macro_f1": 0.96917,
+        "weighted_f1": 0.97547,
+        "top3_accuracy": 0.99742,
+        "nll": 0.09042,
+        "ece": 0.01983,
+        "brier": 0.03902
+      },
+      "plantdoc_test": {
+        "accuracy": 0.26695,
+        "macro_precision": 0.27276,
+        "macro_recall": 0.20466,
+        "macro_f1": 0.21029,
+        "weighted_f1": 0.26811,
+        "top3_accuracy": 0.4322,
+        "nll": 3.5012,
+        "ece": 0.26736,
+        "brier": 0.99763
+      },
+      "temperature": 0.80433,
+      "train_seconds": null
+    },
+    {
+      "name": "v2_field_adapted",
+      "description": "Dual Dense(256\u2192128), Swish, PV train + PlantDoc train (PlantDoc test untouched)",
+      "sel_val": {
+        "accuracy": 0.97155,
+        "macro_precision": 0.96231,
+        "macro_recall": 0.96325,
+        "macro_f1": 0.96254,
+        "weighted_f1": 0.97141,
+        "top3_accuracy": 0.99534,
+        "nll": 0.12411,
+        "ece": 0.01905,
+        "brier": 0.04944
+      },
+      "sel_val_cal_ece": 0.0091,
+      "test": {
+        "accuracy": 0.97444,
+        "macro_precision": 0.96693,
+        "macro_recall": 0.9699,
+        "macro_f1": 0.96828,
+        "weighted_f1": 0.97436,
+        "top3_accuracy": 0.99717,
+        "nll": 0.10341,
+        "ece": 0.02286,
+        "brier": 0.04264
+      },
+      "plantdoc_test": {
+        "accuracy": 0.43644,
+        "macro_precision": 0.4041,
+        "macro_recall": 0.38185,
+        "macro_f1": 0.38095,
+        "weighted_f1": 0.43834,
+        "top3_accuracy": 0.73305,
+        "nll": 2.17708,
+        "ece": 0.20361,
+        "brier": 0.76347
+      },
+      "temperature": 0.80886,
+      "train_seconds": 445.39
+    },
+    {
+      "name": "v2_dual_swish_ls02_plus_tta5",
+      "description": "Best single v2 MobileNetV2 + 5-view TTA (190-img val subset)",
+      "tta_subset_metrics": {
+        "accuracy": 0.96842,
+        "macro_f1": 0.9685,
+        "avg_ms_per_image": 332.99
+      },
+      "standard_subset_metrics": {
+        "accuracy": 0.96316,
+        "macro_f1": 0.96285,
+        "avg_ms_per_image": 9436.28
+      }
+    }
+  ],
+  "created_at": "2026-12-26T05:40:44.617961+00:00",
+  "hardware_note": "Executed on CPU-only native Windows TensorFlow 2.22.1. Full 40-epoch end-to-end Stage 2/3 convolutional fine-tuning & 256\u00d7256 full-dataset training are implemented in ml/training/trainer.py and scripts/optimize_model.py for GPU/WSL2 runs."
+}

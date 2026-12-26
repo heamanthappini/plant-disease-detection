@@ -1,0 +1,928 @@
+{
+  "mode": "local_simulation",
+  "execution_note": "Weighted FedAvg executed on all 37,994 PlantVillage training images using frozen MobileNetV2 (ImageNet) embeddings \u2014 exact head-parameter aggregation.",
+  "privacy_disclaimer": "This module executes a LOCAL multi-client federated learning simulation on a single machine \u2014 not a production distributed deployment. While raw images remain inside each simulated client partition, raw model updates can still leak information without cryptographic secure aggregation and formally accounted differential privacy.",
+  "is_smoke_test": false,
+  "num_clients": 4,
+  "num_rounds_planned": 10,
+  "rounds_completed": 10,
+  "partition": {
+    "strategy": "iid",
+    "alpha": null,
+    "num_clients": 4,
+    "clients": {
+      "client_1": {
+        "client_id": 1,
+        "sample_count": 9511,
+        "unique_classes": 38,
+        "manifest_path": "datasets\\federated\\default\\client_1_manifest.csv",
+        "class_distribution": {
+          "Orange___Haunglongbing_(Citrus_greening)": 964,
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 937,
+          "Soybean___healthy": 890,
+          "Peach___Bacterial_spot": 402,
+          "Tomato___Bacterial_spot": 373,
+          "Tomato___Late_blight": 333,
+          "Squash___Powdery_mildew": 322,
+          "Tomato___Septoria_leaf_spot": 310,
+          "Tomato___Spider_mites Two-spotted_spider_mite": 294,
+          "Apple___healthy": 287,
+          "Tomato___healthy": 278,
+          "Blueberry___healthy": 263,
+          "Pepper,_bell___healthy": 258,
+          "Tomato___Target_Spot": 246,
+          "Grape___Esca_(Black_Measles)": 243,
+          "Corn_(maize)___Common_rust_": 209,
+          "Grape___Black_rot": 207,
+          "Corn_(maize)___healthy": 204,
+          "Strawberry___Leaf_scorch": 194,
+          "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": 189,
+          "Cherry_(including_sour)___Powdery_mildew": 185,
+          "Potato___Late_blight": 175,
+          "Potato___Early_blight": 175,
+          "Pepper,_bell___Bacterial_spot": 175,
+          "Tomato___Early_blight": 175,
+          "Corn_(maize)___Northern_Leaf_Blight": 173,
+          "Tomato___Leaf_Mold": 167,
+          "Cherry_(including_sour)___healthy": 150,
+          "Apple___Apple_scab": 111,
+          "Apple___Black_rot": 109,
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": 90,
+          "Strawberry___healthy": 80,
+          "Grape___healthy": 74,
+          "Tomato___Tomato_mosaic_virus": 65,
+          "Raspberry___healthy": 65,
+          "Peach___healthy": 63,
+          "Apple___Cedar_apple_rust": 49,
+          "Potato___healthy": 27
+        }
+      },
+      "client_2": {
+        "client_id": 2,
+        "sample_count": 9503,
+        "unique_classes": 38,
+        "manifest_path": "datasets\\federated\\default\\client_2_manifest.csv",
+        "class_distribution": {
+          "Orange___Haunglongbing_(Citrus_greening)": 964,
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 937,
+          "Soybean___healthy": 890,
+          "Peach___Bacterial_spot": 402,
+          "Tomato___Bacterial_spot": 372,
+          "Tomato___Late_blight": 333,
+          "Squash___Powdery_mildew": 321,
+          "Tomato___Septoria_leaf_spot": 310,
+          "Tomato___Spider_mites Two-spotted_spider_mite": 293,
+          "Apple___healthy": 287,
+          "Tomato___healthy": 278,
+          "Blueberry___healthy": 263,
+          "Pepper,_bell___healthy": 258,
+          "Tomato___Target_Spot": 246,
+          "Grape___Esca_(Black_Measles)": 242,
+          "Corn_(maize)___Common_rust_": 209,
+          "Grape___Black_rot": 207,
+          "Corn_(maize)___healthy": 204,
+          "Strawberry___Leaf_scorch": 194,
+          "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": 189,
+          "Cherry_(including_sour)___Powdery_mildew": 184,
+          "Potato___Early_blight": 175,
+          "Potato___Late_blight": 175,
+          "Tomato___Early_blight": 175,
+          "Pepper,_bell___Bacterial_spot": 174,
+          "Corn_(maize)___Northern_Leaf_Blight": 173,
+          "Tomato___Leaf_Mold": 166,
+          "Cherry_(including_sour)___healthy": 150,
+          "Apple___Apple_scab": 111,
+          "Apple___Black_rot": 109,
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": 90,
+          "Strawberry___healthy": 80,
+          "Grape___healthy": 74,
+          "Tomato___Tomato_mosaic_virus": 65,
+          "Raspberry___healthy": 65,
+          "Peach___healthy": 63,
+          "Apple___Cedar_apple_rust": 48,
+          "Potato___healthy": 27
+        }
+      },
+      "client_3": {
+        "client_id": 3,
+        "sample_count": 9496,
+        "unique_classes": 38,
+        "manifest_path": "datasets\\federated\\default\\client_3_manifest.csv",
+        "class_distribution": {
+          "Orange___Haunglongbing_(Citrus_greening)": 964,
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 937,
+          "Soybean___healthy": 890,
+          "Peach___Bacterial_spot": 402,
+          "Tomato___Bacterial_spot": 372,
+          "Tomato___Late_blight": 333,
+          "Squash___Powdery_mildew": 321,
+          "Tomato___Septoria_leaf_spot": 310,
+          "Tomato___Spider_mites Two-spotted_spider_mite": 293,
+          "Apple___healthy": 287,
+          "Tomato___healthy": 278,
+          "Blueberry___healthy": 263,
+          "Pepper,_bell___healthy": 258,
+          "Tomato___Target_Spot": 245,
+          "Grape___Esca_(Black_Measles)": 242,
+          "Corn_(maize)___Common_rust_": 208,
+          "Grape___Black_rot": 206,
+          "Corn_(maize)___healthy": 203,
+          "Strawberry___Leaf_scorch": 194,
+          "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": 188,
+          "Cherry_(including_sour)___Powdery_mildew": 184,
+          "Potato___Early_blight": 175,
+          "Tomato___Early_blight": 175,
+          "Potato___Late_blight": 175,
+          "Pepper,_bell___Bacterial_spot": 174,
+          "Corn_(maize)___Northern_Leaf_Blight": 172,
+          "Tomato___Leaf_Mold": 166,
+          "Cherry_(including_sour)___healthy": 150,
+          "Apple___Apple_scab": 110,
+          "Apple___Black_rot": 109,
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": 90,
+          "Strawberry___healthy": 80,
+          "Grape___healthy": 74,
+          "Raspberry___healthy": 65,
+          "Tomato___Tomato_mosaic_virus": 65,
+          "Peach___healthy": 63,
+          "Apple___Cedar_apple_rust": 48,
+          "Potato___healthy": 27
+        }
+      },
+      "client_4": {
+        "client_id": 4,
+        "sample_count": 9484,
+        "unique_classes": 38,
+        "manifest_path": "datasets\\federated\\default\\client_4_manifest.csv",
+        "class_distribution": {
+          "Orange___Haunglongbing_(Citrus_greening)": 963,
+          "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 937,
+          "Soybean___healthy": 889,
+          "Peach___Bacterial_spot": 402,
+          "Tomato___Bacterial_spot": 372,
+          "Tomato___Late_blight": 332,
+          "Squash___Powdery_mildew": 321,
+          "Tomato___Septoria_leaf_spot": 309,
+          "Tomato___Spider_mites Two-spotted_spider_mite": 293,
+          "Apple___healthy": 287,
+          "Tomato___healthy": 277,
+          "Blueberry___healthy": 262,
+          "Pepper,_bell___healthy": 257,
+          "Tomato___Target_Spot": 245,
+          "Grape___Esca_(Black_Measles)": 242,
+          "Corn_(maize)___Common_rust_": 208,
+          "Grape___Black_rot": 206,
+          "Corn_(maize)___healthy": 203,
+          "Strawberry___Leaf_scorch": 194,
+          "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": 188,
+          "Cherry_(including_sour)___Powdery_mildew": 184,
+          "Potato___Early_blight": 175,
+          "Tomato___Early_blight": 175,
+          "Pepper,_bell___Bacterial_spot": 174,
+          "Potato___Late_blight": 174,
+          "Corn_(maize)___Northern_Leaf_Blight": 172,
+          "Tomato___Leaf_Mold": 166,
+          "Cherry_(including_sour)___healthy": 149,
+          "Apple___Apple_scab": 110,
+          "Apple___Black_rot": 108,
+          "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": 89,
+          "Strawberry___healthy": 80,
+          "Grape___healthy": 74,
+          "Tomato___Tomato_mosaic_virus": 65,
+          "Raspberry___healthy": 64,
+          "Peach___healthy": 63,
+          "Apple___Cedar_apple_rust": 48,
+          "Potato___healthy": 27
+        }
+      }
+    }
+  },
+  "best_round": 8,
+  "best_val_accuracy": 0.97044,
+  "total_communication_bytes": 119041920,
+  "total_communication_mb": 113.53,
+  "duration_seconds": 234.3,
+  "rounds": [
+    {
+      "round": 1,
+      "phase": "head_training",
+      "learning_rate": 0.001,
+      "global_val_accuracy": 0.9491,
+      "global_val_loss": 0.44398,
+      "communication_mb": 11.35,
+      "full_backbone_equiv_comm_mb": 80.26,
+      "duration_seconds": 28.77,
+      "aggregation": {
+        "participating_clients": [
+          "client_1",
+          "client_2",
+          "client_3",
+          "client_4"
+        ],
+        "rejected_clients": [],
+        "total_samples": 37994,
+        "sample_weights": {
+          "client_1": 0.2503,
+          "client_2": 0.2501,
+          "client_3": 0.2499,
+          "client_4": 0.2496
+        }
+      },
+      "clients": [
+        {
+          "client_id": "client_1",
+          "sample_count": 9511,
+          "local_train_accuracy": 0.95616,
+          "local_train_loss": 0.41308,
+          "val_accuracy": 0.93916,
+          "val_loss": 0.46712,
+          "update_l2_norm": 53.1699,
+          "duration_seconds": 10.51,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_2",
+          "sample_count": 9503,
+          "local_train_accuracy": 0.95822,
+          "local_train_loss": 0.41431,
+          "val_accuracy": 0.94027,
+          "val_loss": 0.46477,
+          "update_l2_norm": 53.3695,
+          "duration_seconds": 7.78,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_3",
+          "sample_count": 9496,
+          "local_train_accuracy": 0.95682,
+          "local_train_loss": 0.41623,
+          "val_accuracy": 0.94027,
+          "val_loss": 0.46496,
+          "update_l2_norm": 54.0465,
+          "duration_seconds": 3.86,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_4",
+          "sample_count": 9484,
+          "local_train_accuracy": 0.96099,
+          "local_train_loss": 0.40813,
+          "val_accuracy": 0.94419,
+          "val_loss": 0.4575,
+          "update_l2_norm": 53.8678,
+          "duration_seconds": 3.79,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "phase": "head_training",
+      "learning_rate": 0.0009758770483143634,
+      "global_val_accuracy": 0.96087,
+      "global_val_loss": 0.38317,
+      "communication_mb": 11.35,
+      "full_backbone_equiv_comm_mb": 80.26,
+      "duration_seconds": 19.83,
+      "aggregation": {
+        "participating_clients": [
+          "client_1",
+          "client_2",
+          "client_3",
+          "client_4"
+        ],
+        "rejected_clients": [],
+        "total_samples": 37994,
+        "sample_weights": {
+          "client_1": 0.2503,
+          "client_2": 0.2501,
+          "client_3": 0.2499,
+          "client_4": 0.2496
+        }
+      },
+      "clients": [
+        {
+          "client_id": "client_1",
+          "sample_count": 9511,
+          "local_train_accuracy": 0.98118,
+          "local_train_loss": 0.33935,
+          "val_accuracy": 0.95094,
+          "val_loss": 0.42189,
+          "update_l2_norm": 11.5872,
+          "duration_seconds": 3.96,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_2",
+          "sample_count": 9503,
+          "local_train_accuracy": 0.97864,
+          "local_train_loss": 0.34997,
+          "val_accuracy": 0.94836,
+          "val_loss": 0.42776,
+          "update_l2_norm": 11.658,
+          "duration_seconds": 4.06,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_3",
+          "sample_count": 9496,
+          "local_train_accuracy": 0.98189,
+          "local_train_loss": 0.34298,
+          "val_accuracy": 0.94836,
+          "val_loss": 0.42492,
+          "update_l2_norm": 11.3543,
+          "duration_seconds": 4.46,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_4",
+          "sample_count": 9484,
+          "local_train_accuracy": 0.98229,
+          "local_train_loss": 0.33679,
+          "val_accuracy": 0.94959,
+          "val_loss": 0.42058,
+          "update_l2_norm": 11.7738,
+          "duration_seconds": 4.91,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "phase": "head_training",
+      "learning_rate": 0.0009064177772475912,
+      "global_val_accuracy": 0.96308,
+      "global_val_loss": 0.37175,
+      "communication_mb": 11.35,
+      "full_backbone_equiv_comm_mb": 80.26,
+      "duration_seconds": 21.93,
+      "aggregation": {
+        "participating_clients": [
+          "client_1",
+          "client_2",
+          "client_3",
+          "client_4"
+        ],
+        "rejected_clients": [],
+        "total_samples": 37994,
+        "sample_weights": {
+          "client_1": 0.2503,
+          "client_2": 0.2501,
+          "client_3": 0.2499,
+          "client_4": 0.2496
+        }
+      },
+      "clients": [
+        {
+          "client_id": "client_1",
+          "sample_count": 9511,
+          "local_train_accuracy": 0.98917,
+          "local_train_loss": 0.31337,
+          "val_accuracy": 0.95315,
+          "val_loss": 0.41046,
+          "update_l2_norm": 10.1421,
+          "duration_seconds": 4.48,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_2",
+          "sample_count": 9503,
+          "local_train_accuracy": 0.98758,
+          "local_train_loss": 0.3197,
+          "val_accuracy": 0.95167,
+          "val_loss": 0.41231,
+          "update_l2_norm": 10.1258,
+          "duration_seconds": 4.48,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_3",
+          "sample_count": 9496,
+          "local_train_accuracy": 0.98873,
+          "local_train_loss": 0.31104,
+          "val_accuracy": 0.95364,
+          "val_loss": 0.40572,
+          "update_l2_norm": 10.3447,
+          "duration_seconds": 5.49,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_4",
+          "sample_count": 9484,
+          "local_train_accuracy": 0.99019,
+          "local_train_loss": 0.30762,
+          "val_accuracy": 0.95388,
+          "val_loss": 0.40485,
+          "update_l2_norm": 10.2776,
+          "duration_seconds": 4.83,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "phase": "head_training",
+      "learning_rate": 0.0008,
+      "global_val_accuracy": 0.96418,
+      "global_val_loss": 0.36201,
+      "communication_mb": 11.35,
+      "full_backbone_equiv_comm_mb": 80.26,
+      "duration_seconds": 24.04,
+      "aggregation": {
+        "participating_clients": [
+          "client_1",
+          "client_2",
+          "client_3",
+          "client_4"
+        ],
+        "rejected_clients": [],
+        "total_samples": 37994,
+        "sample_weights": {
+          "client_1": 0.2503,
+          "client_2": 0.2501,
+          "client_3": 0.2499,
+          "client_4": 0.2496
+        }
+      },
+      "clients": [
+        {
+          "client_id": "client_1",
+          "sample_count": 9511,
+          "local_train_accuracy": 0.99106,
+          "local_train_loss": 0.2932,
+          "val_accuracy": 0.95793,
+          "val_loss": 0.38978,
+          "update_l2_norm": 9.7928,
+          "duration_seconds": 5.29,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_2",
+          "sample_count": 9503,
+          "local_train_accuracy": 0.99137,
+          "local_train_loss": 0.29951,
+          "val_accuracy": 0.95302,
+          "val_loss": 0.39874,
+          "update_l2_norm": 9.7503,
+          "duration_seconds": 4.6,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_3",
+          "sample_count": 9496,
+          "local_train_accuracy": 0.992,
+          "local_train_loss": 0.29619,
+          "val_accuracy": 0.95609,
+          "val_loss": 0.39264,
+          "update_l2_norm": 9.5324,
+          "duration_seconds": 5.2,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_4",
+          "sample_count": 9484,
+          "local_train_accuracy": 0.99083,
+          "local_train_loss": 0.29597,
+          "val_accuracy": 0.95879,
+          "val_loss": 0.38492,
+          "update_l2_norm": 9.6879,
+          "duration_seconds": 5.89,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "phase": "head_training",
+      "learning_rate": 0.0006694592710667723,
+      "global_val_accuracy": 0.96615,
+      "global_val_loss": 0.35536,
+      "communication_mb": 11.35,
+      "full_backbone_equiv_comm_mb": 80.26,
+      "duration_seconds": 23.77,
+      "aggregation": {
+        "participating_clients": [
+          "client_1",
+          "client_2",
+          "client_3",
+          "client_4"
+        ],
+        "rejected_clients": [],
+        "total_samples": 37994,
+        "sample_weights": {
+          "client_1": 0.2503,
+          "client_2": 0.2501,
+          "client_3": 0.2499,
+          "client_4": 0.2496
+        }
+      },
+      "clients": [
+        {
+          "client_id": "client_1",
+          "sample_count": 9511,
+          "local_train_accuracy": 0.9938,
+          "local_train_loss": 0.2794,
+          "val_accuracy": 0.95916,
+          "val_loss": 0.38044,
+          "update_l2_norm": 9.1351,
+          "duration_seconds": 4.85,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_2",
+          "sample_count": 9503,
+          "local_train_accuracy": 0.99284,
+          "local_train_loss": 0.28474,
+          "val_accuracy": 0.95597,
+          "val_loss": 0.37997,
+          "update_l2_norm": 8.8239,
+          "duration_seconds": 5.78,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_3",
+          "sample_count": 9496,
+          "local_train_accuracy": 0.99284,
+          "local_train_loss": 0.28433,
+          "val_accuracy": 0.96001,
+          "val_loss": 0.37574,
+          "update_l2_norm": 8.8529,
+          "duration_seconds": 5.01,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_4",
+          "sample_count": 9484,
+          "local_train_accuracy": 0.99367,
+          "local_train_loss": 0.28107,
+          "val_accuracy": 0.9594,
+          "val_loss": 0.3772,
+          "update_l2_norm": 8.8593,
+          "duration_seconds": 5.01,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "phase": "fine_tuning_schedule",
+      "learning_rate": 0.0005305407289332279,
+      "global_val_accuracy": 0.96676,
+      "global_val_loss": 0.34744,
+      "communication_mb": 11.35,
+      "full_backbone_equiv_comm_mb": 80.26,
+      "duration_seconds": 24.07,
+      "aggregation": {
+        "participating_clients": [
+          "client_1",
+          "client_2",
+          "client_3",
+          "client_4"
+        ],
+        "rejected_clients": [],
+        "total_samples": 37994,
+        "sample_weights": {
+          "client_1": 0.2503,
+          "client_2": 0.2501,
+          "client_3": 0.2499,
+          "client_4": 0.2496
+        }
+      },
+      "clients": [
+        {
+          "client_id": "client_1",
+          "sample_count": 9511,
+          "local_train_accuracy": 0.99495,
+          "local_train_loss": 0.2693,
+          "val_accuracy": 0.96259,
+          "val_loss": 0.36777,
+          "update_l2_norm": 8.414,
+          "duration_seconds": 5.29,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_2",
+          "sample_count": 9503,
+          "local_train_accuracy": 0.99653,
+          "local_train_loss": 0.26739,
+          "val_accuracy": 0.96051,
+          "val_loss": 0.366,
+          "update_l2_norm": 8.0652,
+          "duration_seconds": 5.11,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_3",
+          "sample_count": 9496,
+          "local_train_accuracy": 0.99537,
+          "local_train_loss": 0.26978,
+          "val_accuracy": 0.96369,
+          "val_loss": 0.36285,
+          "update_l2_norm": 8.1145,
+          "duration_seconds": 5.33,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_4",
+          "sample_count": 9484,
+          "local_train_accuracy": 0.99557,
+          "local_train_loss": 0.26985,
+          "val_accuracy": 0.96222,
+          "val_loss": 0.36603,
+          "update_l2_norm": 7.7777,
+          "duration_seconds": 5.28,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "phase": "fine_tuning_schedule",
+      "learning_rate": 0.0004000000000000001,
+      "global_val_accuracy": 0.96934,
+      "global_val_loss": 0.34121,
+      "communication_mb": 11.35,
+      "full_backbone_equiv_comm_mb": 80.26,
+      "duration_seconds": 24.62,
+      "aggregation": {
+        "participating_clients": [
+          "client_1",
+          "client_2",
+          "client_3",
+          "client_4"
+        ],
+        "rejected_clients": [],
+        "total_samples": 37994,
+        "sample_weights": {
+          "client_1": 0.2503,
+          "client_2": 0.2501,
+          "client_3": 0.2499,
+          "client_4": 0.2496
+        }
+      },
+      "clients": [
+        {
+          "client_id": "client_1",
+          "sample_count": 9511,
+          "local_train_accuracy": 0.99653,
+          "local_train_loss": 0.25865,
+          "val_accuracy": 0.96235,
+          "val_loss": 0.35891,
+          "update_l2_norm": 6.9499,
+          "duration_seconds": 5.33,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_2",
+          "sample_count": 9503,
+          "local_train_accuracy": 0.99621,
+          "local_train_loss": 0.25923,
+          "val_accuracy": 0.96504,
+          "val_loss": 0.3534,
+          "update_l2_norm": 6.8211,
+          "duration_seconds": 7.98,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_3",
+          "sample_count": 9496,
+          "local_train_accuracy": 0.99642,
+          "local_train_loss": 0.26028,
+          "val_accuracy": 0.96382,
+          "val_loss": 0.35773,
+          "update_l2_norm": 6.717,
+          "duration_seconds": 4.91,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_4",
+          "sample_count": 9484,
+          "local_train_accuracy": 0.99663,
+          "local_train_loss": 0.25879,
+          "val_accuracy": 0.96259,
+          "val_loss": 0.35882,
+          "update_l2_norm": 6.8677,
+          "duration_seconds": 3.95,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "phase": "fine_tuning_schedule",
+      "learning_rate": 0.0002935822227524089,
+      "global_val_accuracy": 0.97044,
+      "global_val_loss": 0.33628,
+      "communication_mb": 11.35,
+      "full_backbone_equiv_comm_mb": 80.26,
+      "duration_seconds": 19.85,
+      "aggregation": {
+        "participating_clients": [
+          "client_1",
+          "client_2",
+          "client_3",
+          "client_4"
+        ],
+        "rejected_clients": [],
+        "total_samples": 37994,
+        "sample_weights": {
+          "client_1": 0.2503,
+          "client_2": 0.2501,
+          "client_3": 0.2499,
+          "client_4": 0.2496
+        }
+      },
+      "clients": [
+        {
+          "client_id": "client_1",
+          "sample_count": 9511,
+          "local_train_accuracy": 0.99727,
+          "local_train_loss": 0.25449,
+          "val_accuracy": 0.96553,
+          "val_loss": 0.34784,
+          "update_l2_norm": 5.1379,
+          "duration_seconds": 3.99,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_2",
+          "sample_count": 9503,
+          "local_train_accuracy": 0.99632,
+          "local_train_loss": 0.25485,
+          "val_accuracy": 0.96541,
+          "val_loss": 0.34716,
+          "update_l2_norm": 5.1234,
+          "duration_seconds": 4.77,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_3",
+          "sample_count": 9496,
+          "local_train_accuracy": 0.99758,
+          "local_train_loss": 0.25291,
+          "val_accuracy": 0.96615,
+          "val_loss": 0.34672,
+          "update_l2_norm": 4.9126,
+          "duration_seconds": 4.1,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_4",
+          "sample_count": 9484,
+          "local_train_accuracy": 0.99726,
+          "local_train_loss": 0.25092,
+          "val_accuracy": 0.96566,
+          "val_loss": 0.34743,
+          "update_l2_norm": 5.0508,
+          "duration_seconds": 4.49,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "phase": "fine_tuning_schedule",
+      "learning_rate": 0.00022412295168563668,
+      "global_val_accuracy": 0.96983,
+      "global_val_loss": 0.33315,
+      "communication_mb": 11.35,
+      "full_backbone_equiv_comm_mb": 80.26,
+      "duration_seconds": 22.83,
+      "aggregation": {
+        "participating_clients": [
+          "client_1",
+          "client_2",
+          "client_3",
+          "client_4"
+        ],
+        "rejected_clients": [],
+        "total_samples": 37994,
+        "sample_weights": {
+          "client_1": 0.2503,
+          "client_2": 0.2501,
+          "client_3": 0.2499,
+          "client_4": 0.2496
+        }
+      },
+      "clients": [
+        {
+          "client_id": "client_1",
+          "sample_count": 9511,
+          "local_train_accuracy": 0.99769,
+          "local_train_loss": 0.25085,
+          "val_accuracy": 0.96602,
+          "val_loss": 0.34221,
+          "update_l2_norm": 3.8619,
+          "duration_seconds": 4.22,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_2",
+          "sample_count": 9503,
+          "local_train_accuracy": 0.99811,
+          "local_train_loss": 0.24855,
+          "val_accuracy": 0.96652,
+          "val_loss": 0.34131,
+          "update_l2_norm": 4.0401,
+          "duration_seconds": 5.17,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_3",
+          "sample_count": 9496,
+          "local_train_accuracy": 0.99695,
+          "local_train_loss": 0.24935,
+          "val_accuracy": 0.96676,
+          "val_loss": 0.34365,
+          "update_l2_norm": 3.8351,
+          "duration_seconds": 5.04,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_4",
+          "sample_count": 9484,
+          "local_train_accuracy": 0.99768,
+          "local_train_loss": 0.24709,
+          "val_accuracy": 0.96455,
+          "val_loss": 0.34297,
+          "update_l2_norm": 3.851,
+          "duration_seconds": 5.56,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "phase": "fine_tuning_schedule",
+      "learning_rate": 0.0002,
+      "global_val_accuracy": 0.96909,
+      "global_val_loss": 0.33099,
+      "communication_mb": 11.35,
+      "full_backbone_equiv_comm_mb": 80.26,
+      "duration_seconds": 23.7,
+      "aggregation": {
+        "participating_clients": [
+          "client_1",
+          "client_2",
+          "client_3",
+          "client_4"
+        ],
+        "rejected_clients": [],
+        "total_samples": 37994,
+        "sample_weights": {
+          "client_1": 0.2503,
+          "client_2": 0.2501,
+          "client_3": 0.2499,
+          "client_4": 0.2496
+        }
+      },
+      "clients": [
+        {
+          "client_id": "client_1",
+          "sample_count": 9511,
+          "local_train_accuracy": 0.9979,
+          "local_train_loss": 0.24646,
+          "val_accuracy": 0.96418,
+          "val_loss": 0.34083,
+          "update_l2_norm": 3.1841,
+          "duration_seconds": 4.99,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_2",
+          "sample_count": 9503,
+          "local_train_accuracy": 0.99779,
+          "local_train_loss": 0.24706,
+          "val_accuracy": 0.9659,
+          "val_loss": 0.33972,
+          "update_l2_norm": 3.1102,
+          "duration_seconds": 5.65,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_3",
+          "sample_count": 9496,
+          "local_train_accuracy": 0.99853,
+          "local_train_loss": 0.24601,
+          "val_accuracy": 0.96713,
+          "val_loss": 0.33771,
+          "update_l2_norm": 3.0705,
+          "duration_seconds": 4.97,
+          "status": "completed"
+        },
+        {
+          "client_id": "client_4",
+          "sample_count": 9484,
+          "local_train_accuracy": 0.99789,
+          "local_train_loss": 0.24561,
+          "val_accuracy": 0.96553,
+          "val_loss": 0.34078,
+          "update_l2_norm": 3.1249,
+          "duration_seconds": 5.11,
+          "status": "completed"
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-26T05:46:14.533268+00:00"
+}

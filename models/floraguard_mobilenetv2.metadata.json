@@ -1,0 +1,12 @@
+{
+  "model_path": "models\\floraguard_mobilenetv2.keras",
+  "architecture": "mobilenetv2",
+  "run_name": "v1_baseline_mobilenetv2",
+  "num_classes": 38,
+  "image_size": 224,
+  "preprocessing_mode": "mobilenet_v2_minus1_to_1",
+  "temperature": 0.59203,
+  "promoted_over_v1": false,
+  "is_smoke_test": false,
+  "trained_at": "2026-12-26T05:40:44.587552+00:00"
+}
