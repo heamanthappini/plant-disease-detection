@@ -1,0 +1,38 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "frontend": {
+      "root": "frontend/",
+      "rewrites": [
+        { "source": "/(.*)", "destination": "/index.html" }
+      ],
+      "headers": [
+        {
+          "source": "/assets/(.*)",
+          "headers": [
+            { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+          ]
+        }
+      ]
+    },
+    "backend": {
+      "root": ".",
+      "framework": "fastapi",
+      "entrypoint": "backend/app/main.py",
+      "functions": {
+        "backend/app/main.py": {
+          "maxDuration": 300,
+          "excludeFiles": "{frontend/**,datasets/**,tests/**,docs/**,scripts/**,checkpoints/**,reports/**,.github/**,FloraGuard_AI_Demo.mp4,artifacts/deduplication_index.csv,models/floraguard_mobilenetv2_v*.keras,models/floraguard_mobilenetv2_smoke.*}"
+        }
+      }
+    }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": { "service": "backend" } },
+    { "source": "/ws/(.*)", "destination": { "service": "backend" } },
+    { "source": "/docs(.*)", "destination": { "service": "backend" } },
+    { "source": "/redoc(.*)", "destination": { "service": "backend" } },
+    { "source": "/openapi.json", "destination": { "service": "backend" } },
+    { "source": "/(.*)", "destination": { "service": "frontend" } }
+  ]
+}

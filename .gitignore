@@ -74,6 +74,7 @@ frontend/src/assets/images/hero-farm.jpg
 frontend/src/assets/images/macro-leaf.jpg
 
 # Test / IDE
+.vercel/
 .vscode/
 .idea/
 playwright-report/

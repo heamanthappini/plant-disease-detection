@@ -10,6 +10,15 @@ from typing import List
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
+IS_VERCEL = bool(os.getenv("VERCEL"))
+DEFAULT_STORAGE_DIR = (
+    "/tmp/floraguard_storage" if IS_VERCEL else str(PROJECT_ROOT / "backend" / "storage")
+)
+DEFAULT_DATABASE_URL = (
+    "sqlite:////tmp/floraguard.db"
+    if IS_VERCEL
+    else f"sqlite:///{(PROJECT_ROOT / 'backend' / 'storage' / 'floraguard.db').as_posix()}"
+)
 
 
 class Settings(BaseSettings):
@@ -33,9 +42,9 @@ class Settings(BaseSettings):
         "http://localhost:3000,http://127.0.0.1:3000"
     )
 
-    DATABASE_URL: str = f"sqlite:///{(PROJECT_ROOT / 'backend' / 'storage' / 'floraguard.db').as_posix()}"
+    DATABASE_URL: str = DEFAULT_DATABASE_URL
 
-    STORAGE_DIR: str = str(PROJECT_ROOT / "backend" / "storage")
+    STORAGE_DIR: str = DEFAULT_STORAGE_DIR
     MODEL_DIR: str = str(PROJECT_ROOT / "models")
     ARTIFACTS_DIR: str = str(PROJECT_ROOT / "artifacts")
     CHECKPOINTS_DIR: str = str(PROJECT_ROOT / "checkpoints")
